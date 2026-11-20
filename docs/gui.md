@@ -216,6 +216,8 @@ flutter build windows --release    # 生成 Windows GUI
 
 ## 分发
 
+下次发布前，更新 [`gui/pubspec.yaml`](../gui/pubspec.yaml) 中的 `version`，使 Flutter 的应用版本与 Release 版本一致，然后重新构建 Linux 和 Windows GUI。v2.0.2 构建时该字段仍为 `2.0.1+1`，因此安装包版本和 GUI 内部版本元数据可能不同。
+
 ### Linux
 
 - **AUR**: `lianpkg-gui-bin`（安装到 `/opt/lianpkg-gui/`，创建桌面快捷方式）
